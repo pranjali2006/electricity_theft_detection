@@ -1,0 +1,10 @@
+
+dataset/
+data/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+.git_backup/
